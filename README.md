@@ -1,5 +1,3 @@
-<img width="1519" height="822" alt="Data Professional Survey Dashboard" src="https://github.com/user-attachments/assets/7caf4c86-5eb0-4677-8f15-83e55538b186" />Data Professional Survey Dashboard
-
 An interactive Power BI dashboard built to explore survey responses from data professionals.
 
  Dashboard Preview
