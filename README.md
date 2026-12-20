@@ -2,7 +2,7 @@ An interactive Power BI dashboard built to explore survey responses from data pr
 
  Dashboard Preview
 
-Add the dashboard screenshot to this repository and update the image path below:
+dashboard screenshot below:
 
 <img width="1519" height="822" alt="Data Professional Survey Dashboard" src="https://github.com/user-attachments/assets/3c31bb68-ca63-4cf4-952b-6ad7c88fdd2b" />
 
